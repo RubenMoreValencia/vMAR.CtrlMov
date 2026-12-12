@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite only after the author accepts and publishes a versioned distribution."
+title: "vMAR.CtrlMov: Physical regulation and reference tracking"
+authors:
+  - family-names: "More Valencia"
+    given-names: "Rubén Alexander"
+version: "0.1.0-candidate"
+license: MIT

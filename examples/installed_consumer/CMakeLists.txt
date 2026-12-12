@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.21)
+project(ctrlmov_external_consumer LANGUAGES C)
+find_package(vmar_ctrlmov CONFIG REQUIRED)
+add_executable(ctrlmov_external_consumer main.c)
+target_link_libraries(ctrlmov_external_consumer PRIVATE vmar::vmar_ctrlmov)
+target_compile_features(ctrlmov_external_consumer PRIVATE c_std_23)

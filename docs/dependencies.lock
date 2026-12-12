@@ -1,0 +1,4 @@
+# CtrlMov dependency record. Candidate dependencies are pinned by commit.
+# No other repository lock is modified by this project.
+NumAlg 1.3.0-candidate 3f358526315363b17569ae3a00ba37a810f92695 https://github.com/RubenMoreValencia/vMAR.NumAlg
+# NumAlg NA-H01–04 candidate selected for MP-F6; no tag is asserted.

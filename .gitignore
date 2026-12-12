@@ -1,0 +1,6 @@
+build*/
+stage*/
+evidence/local/
+*.log
+*.dSYM/
+.DS_Store

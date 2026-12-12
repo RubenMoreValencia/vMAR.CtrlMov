@@ -1,0 +1,9 @@
+requirement,contract,implementation,evidence_target,status
+MPF6-R01,Separate nx nu ny nr ne nc,ctrlmov.h dimensions and error_map,tests/test_ctrlmov.c,implemented-not-run
+MPF6-R02,Continuous and sampled PID,pid_continuous_field and pid_sampled_step,tests/test_ctrlmov.c,implemented-not-run
+MPF6-R03,LQR CARE and DARE via NA-H04,lqr_design and lqr_apply,tests/test_ctrlmov.c; examples/installed_consumer,implemented-not-run
+MPF6-R04,Saturation and anti-windup,PID optional Kaw and bounds,tests/test_ctrlmov.c,implemented-not-run
+MPF6-R05,Error effort saturation metrics,metrics_update,tests/test_ctrlmov.c,implemented-not-run
+MPF6-R06,No integrator duplication,continuous field for caller composition,docs/SPEC_MP_F6.md,documented
+MPF6-R07,Nonlinear plant boundary,PID accepts mapped signals; LQR local linear model only,docs/SPEC_MP_F6.md,documented
+MPF6-R08,NumAlg candidate pin,dependencies.lock and direct NA-H calls,docs/dependencies.lock,source-pinned-not-accepted-release
